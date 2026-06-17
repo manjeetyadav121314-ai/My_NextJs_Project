@@ -1,0 +1,94 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Guitar Fundamentals",
+      "slug": "guitar-fundamentals",
+      "description": "Learn the basics of playing guitar with our comprehensive beginner's course.",
+      "price": 99.99,
+      "instructor": "John Doe",
+      "isFeatured": true,
+      "image": "/courses/guitar.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Piano for Beginners",
+      "slug": "piano-for-beginners",
+      "description": "Start your musical journey with foundational piano skills.",
+      "price": 89.99,
+      "instructor": "Jane Smith",
+      "isFeatured": true,
+      "image": "/courses/piano.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Advanced Drumming",
+      "slug": "advanced-drumming",
+      "description": "Master advanced drumming techniques and rhythms.",
+      "price": 119.99,
+      "instructor": "Mike Johnson",
+      "isFeatured": false,
+      "image": "/courses/drums.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Violin Essentials",
+      "slug": "violin-essentials",
+      "description": "Learn violin from scratch with easy lessons.",
+      "price": 79.99,
+      "instructor": "Emily Davis",
+      "isFeatured": true,
+      "image": "/courses/violin.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Music Theory Basics",
+      "slug": "music-theory-basics",
+      "description": "Understand notes, scales, chords, and harmony.",
+      "price": 69.99,
+      "instructor": "Robert Brown",
+      "isFeatured": false,
+      "image": "/courses/theory.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Singing Masterclass",
+      "slug": "singing-masterclass",
+      "description": "Improve your vocal range and singing techniques.",
+      "price": 109.99,
+      "instructor": "Sarah Wilson",
+      "isFeatured": true,
+      "image": "/courses/singing.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Electronic Music Production",
+      "slug": "electronic-music-production",
+      "description": "Create professional electronic music tracks.",
+      "price": 129.99,
+      "instructor": "David Miller",
+      "isFeatured": false,
+      "image": "/courses/production.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Classical Guitar Mastery",
+      "slug": "classical-guitar-mastery",
+      "description": "Explore advanced classical guitar techniques.",
+      "price": 139.99,
+      "instructor": "Carlos Martinez",
+      "isFeatured": true,
+      "image": "/courses/classical-guitar.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Keyboard Skills",
+      "slug": "keyboard-skills",
+      "description": "Develop keyboard playing skills from beginner to intermediate.",
+      "price": 94.99,
+      "instructor": "Anna Taylor",
+      "isFeatured": false,
+      "image": "/courses/keyboard.jpg"
+    }
+  ]
+}
